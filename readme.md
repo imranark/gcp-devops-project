@@ -1,4 +1,4 @@
-# GCP DevOps Project
+### GCP DevOps Project
 
 [![Build Status](https://img.shields.io/github/workflow/status/imranark/gcp-devops-project/Build%20and%20Test)](https://github.com/imranark/gcp-devops-project/actions)
 
